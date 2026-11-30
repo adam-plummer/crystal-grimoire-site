@@ -1,0 +1,44 @@
+Crystal Grimoire: Idle Mage - fact sheet
+(the same as website/press.html; change one, change both, and rerun tools/art/make_press.py)
+
+Title       Crystal Grimoire: Idle Mage
+Developer   Adam Plummer, a sole developer in the United Kingdom
+Released    In closed testing on Google Play; release date to come
+Platform    Android 8.0 and up, phones and tablets
+Price       Free to play. Optional rewarded ads, and one optional purchase: Remove Ads
+            (GBP 4.99), which gives every gift without an ad.
+Genre       Idle, incremental
+Language    English
+Website     https://adam-plummer.github.io/crystal-grimoire-site/
+Contact     crystalgrimoire.game@outlook.com
+
+What it is
+On the hill above the valley stands a tower, and in the tower are seven crystals. When they
+sang, every window in the valley had a light in it. Then the Hush came, the crystals went dark
+and the whole valley with them, and in the morning the Archmage Elowen was gone. You are her
+apprentice, and Wick, her lantern-moth, is still here.
+
+Tap the crystal to make Mana and spend it on familiars who make Mana for you, even while you're
+away. Each of the seven crystals plays its own way: Fire wants fast taps and bursts into an
+Inferno, Ice is happiest left alone until you Shatter its Frost, Lightning wants a steady beat.
+By day you gather light, and each night you pour it into the Lantern. Every night you hold
+brings back a place in the valley. There's one night a day, so the game fits around the rest
+of your life.
+
+Features
+- Seven crystals, each with its own way to play and its own Archmage form
+- 42 familiars, seven spells, a Library and a Workshop
+- 15 Constellations, an Aether tree and seven Trials
+- 20 places in the valley to bring back, and Elowen's story in 16 painted pictures
+- 20 Google Play Games achievements; sign in to carry your game to a new phone
+- Plays offline, with no account needed
+
+How it was made
+The pictures were created with Grok, the story pictures with GPT Image, and the crystals and
+Wick were modelled in Tripo. The music was made with Suno, and the sounds come from the Sonniss
+and Versilian sample libraries. The title is set in Alegreya SC.
+
+In this kit
+fact-sheet.txt, icon-512.png, feature-graphic-1024x500.png, three logos (logo-gilt-1024.png for
+dark backgrounds, logo-ink-1024.png for light ones, logo-wide-gilt-1600.png) and the eight store
+screenshots (1080 x 1920 PNG). The trailer is a separate download on the press page.
