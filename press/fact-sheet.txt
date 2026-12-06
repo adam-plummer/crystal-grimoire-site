@@ -3,7 +3,8 @@ Crystal Grimoire: Idle Mage - fact sheet
 
 Title       Crystal Grimoire: Idle Mage
 Developer   Adam Plummer, a sole developer in the United Kingdom
-Released    In closed testing on Google Play; release date to come
+Released    December 2026 in Ireland and the Philippines; elsewhere soon
+Google Play https://play.google.com/store/apps/details?id=com.crystalgrimoire.game
 Platform    Android 8.0 and up, phones and tablets
 Price       Free to play. Optional rewarded ads, and one optional purchase: Remove Ads
             (GBP 4.99), which gives every gift without an ad.
